@@ -1,6 +1,6 @@
 ###Step by Step Guide to Get Yahoo consumer key and secrets.
 
-1. Go to URL - [http://developer.yahoo.com] and fill username and password. Create account if you don't have one.*
+1. Go to URL - [http://developer.yahoo.com] and fill username and password. Create account if you don't have one.
 
 ![Yahoo](images/yahoo2.jpg)
 
