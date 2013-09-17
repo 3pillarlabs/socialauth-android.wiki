@@ -2,7 +2,7 @@
 
 1. Go to URL - [http://developer.yahoo.com] and fill username and password. Create account if you don't have one.
 
-...![Yahoo](images/yahoo2.jpg)
+   ![Yahoo](images/yahoo2.jpg)
 
 1. You will see Yahoo Developer Network page. Press My Projects button on right most side to open My Projects page. Click New Project Button. You will see the dialog below. Choose standard.
 
