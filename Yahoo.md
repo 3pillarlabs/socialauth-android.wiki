@@ -1,10 +1,10 @@
 ###Step by Step Guide to Get Yahoo consumer key and secrets.
 
-1.Go to URL - [http://developer.yahoo.com] and fill username and password. Create account if you don't have one.
+1. Go to URL - [http://developer.yahoo.com] and fill username and password. Create account if you don't have one.
 
 ![Yahoo](images/yahoo2.jpg)
 
-2.You will see Yahoo Developer Network page. Press My Projects button on right most side to open My Projects page. Click New Project Button. You will see the dialog below. Choose standard.
+2. You will see Yahoo Developer Network page. Press My Projects button on right most side to open My Projects page. Click New Project Button. You will see the dialog below. Choose standard.
 
 https://socialauth-android.googlecode.com/svn/wiki/images/yahoo1.png
 
