@@ -14,30 +14,36 @@
   * For emulator , close it. Relaunch the emulator.
   * If relaunching the emulator not solves the issue, then create new avd and launch it.
 
-Facebook
+**Facebook**
 
-Facebook shows different language sometimes. This is a bug filed to FaceBook.Here is the link :
+  * Facebook shows different language sometimes. This is a bug filed to FaceBook.Here is the link :
 https://developers.facebook.com/bugs/407246299295529?browse=search_4fa410ea79db26337556383
-You may get already authorized screen which is due to recent api changes from Facebook. Press Ok to continue.
-Twitter If you find issue in twitter authentication , you can try following things :
+  * You may get already authorized screen which is due to recent api changes from Facebook. Press Ok to continue.
 
-Check read-write permission in your twitter account
-The callback url field should be field and it should be valid url.
-Check you have used addCallback method. This is due to recent changes in twitter api.
-Linkedin
+**Twitter** 
+If you find issue in twitter authentication , you can try following things :
 
-The callback url field should be valid url.
-You should remove your old app before using the new lib
-Yahoo
+ * Check read-write permission in your twitter account
+ * The callback url field should be field and it should be valid url.
+ * Check you have used addCallback method. This is due to recent changes in twitter api.
 
-Yahoo oAuth screen is not mobile optimized. Although we have tried to do some tweaks in webview but you may face issue in some phones.
-Yahoo takes time to open in emulater due to low rendering speed of emulater.
-If you get URL authentication error for Yahoo. Try to clear you app settings and then login again.
-Yammer
+**Linkedin**
 
-Yammer oAuth screen is not mobile optimized. Although we have tried to do some tweaks in webview but you may face issue in some phones.
-Yammer provides oAuth access to network members only.
-Runkeeper
+ * The callback url field should be valid url.
+ * You should remove your old app before using the new lib
 
-Runkeeper oAuth Screen is partially optimized. We have done optimization at our end.
-Runkeeper takes time to open in emulater due to low rendering speed of emulater.
+**Yahoo**
+
+ * Yahoo oAuth screen is not mobile optimized. Although we have tried to do some tweaks in webview but you may face issue in some phones.
+ * Yahoo takes time to open in emulater due to low rendering speed of emulater.
+ * If you get URL authentication error for Yahoo. Try to clear you app settings and then login again.
+
+**Yammer**
+
+ * Yammer oAuth screen is not mobile optimized. Although we have tried to do some tweaks in webview but you may face issue in some phones.
+ * Yammer provides oAuth access to network members only.
+
+**Runkeeper**
+
+ * Runkeeper oAuth Screen is partially optimized. We have done optimization at our end.
+ * Runkeeper takes time to open in emulater due to low rendering speed of emulater.
