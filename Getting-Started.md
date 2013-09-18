@@ -13,7 +13,7 @@
     * RunKeeper - ([Show Screenshot](https://github.com/3pillarlabs/socialauth-android/wiki/Guide-RunKeeper))
     * Google Plus
 
- * Replace the keys and secrets in oauth_consumer.properties file with your keys and secrets.
+  * Replace the keys and secrets in oauth_consumer.properties file with your keys and secrets.
 
 ###Step 2 : Know SDK
 The SDK contains following directories :
