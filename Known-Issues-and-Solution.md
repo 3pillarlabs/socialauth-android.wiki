@@ -1,5 +1,3 @@
-###Known Issues and Solutions
-
 **General**
 
   * All the providers disallow same message to be post again to avoid spamming.You may get error if you try to post same message.
