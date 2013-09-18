@@ -47,8 +47,67 @@ Here is the code snippet :
     }
 ```
 
+### Share Message
+Supports : Facebook, Twitter, Linkedin, !MySpace, Yahoo, Yammer) 
+```
+private final class ResponseListener implements DialogListener 
+{
+   public void onComplete(Bundle values) {
+     	    
+   edit = (EditText) findViewById(R.id.editTxt);
+   adapter.updateStatus(edit.getText().toString(), new MessageListener(),false);
+   }
 
+   public void onError(DialogError error) {
+     Log.d("ShareBar" , "Error");
+   }
 
-You can also use share-bar to load profile , contacts , images and feeds.
+   public void onCancel() {
+     Log.d("ShareBar" , "Cancelled");
+   }
+
+}
+
+// To get status of message after authentication
+private final class MessageListener implements SocialAuthListener<Integer> {
+ 
+   public void onExecute(Integer t) {
+   
+   Integer status = t;
+   
+   if (status.intValue() == 200 || status.intValue() == 201 ||status.intValue() == 204)
+   Toast.makeText(ShareBarActivity.this, "Message posted",   Toast.LENGTH_LONG).show();
+   
+   else
+   Toast.makeText(ShareBarActivity.this, "Message not posted",Toast.LENGTH_LONG).show();
+  }
+
+  public void onError(SocialAuthError e) {
+
+  }
+}
+```
+###Share Message by EMAIL & MMS 
+This functionality is currently supported by only share-bar and share-button
+```
+{{{
+private final class ResponseListener implements DialogListener 
+{
+   public void onComplete(Bundle values) {
+   final String providerName =values.getString(SocialAuthAdapter.PROVIDER);
+
+// Share via Email Intent
+if (providerName.equalsIgnoreCase("share_mail")) {
+	// enter your email intent code here			
+}
+
+// Share via MMS Intent
+if (providerName.equalsIgnoreCase("share_mms")) {
+	// enter your mms intent code here			
+}
+}
+```
+
+You can also use share-bar to load profile,contacts, albums ,feeds and uploading images. But we recommend it use for sharing.
 
 To see the functionality, view share-bar example from socialauth-android-sdk-2.6 zip on Download Page.
