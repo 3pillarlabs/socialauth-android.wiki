@@ -1,9 +1,6 @@
-
 SocialAuth Android lets you you get user profile after authentication. All the providers support this functionality.
 
-
-https://socialauth-android.googlecode.com/svn/wiki/images/profile.png
-
+ ![Profile](images/profile.png)
 
 ###Implementation
 ```
