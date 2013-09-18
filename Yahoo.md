@@ -10,10 +10,9 @@
 
 
 1. Fill your application name, app description, callback url and app domain. Write any dummmy url as callback url and app domain. Next in Access Scopes -> Choose app requires access to private user data. On choosing you will get list of Yahoo Services. Here are the settings -> 
-
-    * Contacts : read
-    * Social Directory(Profiles) : read public 
-    * Status : read/write 
-    * rest : none
+  * Contacts : read
+  * Social Directory(Profiles) : read public 
+  * Status : read/write 
+  * rest : none
 
 1. You will then see the details page contains info about consumer key and secret. Note down key and secret and copy them in oauth_consumers.properties.
