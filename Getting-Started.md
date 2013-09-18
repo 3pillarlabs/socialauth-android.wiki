@@ -37,6 +37,7 @@ Add images of providers to drawables. You can also take images from apps in exam
  <uses-permission android:name="android.permission.INTERNET"></uses-permission>
  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"></uses-permission>
 ```
+
 ###Step 5 : Adding Config changes attributes
 If your app uses both portrait and landscape modes , we recommend you to use follow settings in activity tag.
 ```
