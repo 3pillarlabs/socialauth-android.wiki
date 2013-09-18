@@ -43,7 +43,8 @@ If your app uses both portrait and landscape modes , we recommend you to use fol
 ```
 android:configChanges="keyboardHidden|orientation"
 ```
-Step 6 : Implementation
+
+###Step 6 : Implementation
 You can use library in following three ways :
 
   * By creating a Share Button that will call a dialog to show list of all providers. See (sharebuttonexample) page for implementation.
