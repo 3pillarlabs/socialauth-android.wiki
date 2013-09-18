@@ -1,4 +1,4 @@
-SocialAuth Android lets you get user albums and photos after authentication. All the providers support this functionality.
+SocialAuth Android lets you get user albums and photos after authentication. Facebook and Twitter support this functionality.
 
  ![Album](images/album.png)
 
