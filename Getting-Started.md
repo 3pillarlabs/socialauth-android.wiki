@@ -3,7 +3,7 @@
   * Get the API Keys and secrets for providers you want to integrate in app. You can take help from following URLs :
     * Twitter - ([Show ScreenShot](https://github.com/3pillarlabs/socialauth-android/wiki/Guide-Twitter))
     * Facebook - ([Show Screenshot](https://github.com/3pillarlabs/socialauth-android/wiki/Guide-Facebook))
-    * MySpace - ([Show Screenshot](https://github.com/3pillarlabs/socialauth-android/wiki/Guide-MySpace))
+    * MySpace - ([Show Screenshot](https://github.com/3pillarlabs/socialauth-android/wiki/Guide--MySpace))
     * Linkedin - ([Show Screenshot](https://github.com/3pillarlabs/socialauth-android/wiki/Guide-Linkedin))
     * Yahoo - ([Show Screenshot](https://github.com/3pillarlabs/socialauth-android/wiki/Guide-Yahoo))
     * Google - ([Show Screenshot](https://github.com/3pillarlabs/socialauth-android/wiki/Guide-Google))
