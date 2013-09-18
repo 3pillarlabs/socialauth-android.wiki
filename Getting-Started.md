@@ -3,15 +3,15 @@
   * Get the API Keys and secrets for providers you want to integrate in app. You can take help from following URLs :
     * Twitter - ([Show ScreenShot](https://github.com/3pillarlabs/socialauth-android/wiki/Guide-Twitter))
     * Facebook - ([Show Screenshot](https://github.com/3pillarlabs/socialauth-android/wiki/Guide-Facebook))
-    * MySpace - (Show Screenshot)
-    * Linkedin - (Show Screenshot)
-    * Yahoo - (Show Screenshot)
-    * Google - (Show Screenshot)
-    * SalesForce - (Show Screenshot)
-    * Foursquare - (Show Screenshot)
-    * Yammer - (Show Screenshot)
-    * Runkeeper - (Show Screenshot)
-    * Google Plus( Google OAuth 2.0) -
+    * MySpace - ([Show Screenshot](https://github.com/3pillarlabs/socialauth-android/wiki/Guide-MySpace))
+    * Linkedin - ([Show Screenshot](https://github.com/3pillarlabs/socialauth-android/wiki/Guide-Linkedin))
+    * Yahoo - ([Show Screenshot](https://github.com/3pillarlabs/socialauth-android/wiki/Guide-Yahoo))
+    * Google - ([Show Screenshot](https://github.com/3pillarlabs/socialauth-android/wiki/Guide-Google))
+    * SalesForce - ([Show Screenshot](https://github.com/3pillarlabs/socialauth-android/wiki/Guide-SalesForce))
+    * FourSquare - ([Show Screenshot](https://github.com/3pillarlabs/socialauth-android/wiki/Guide-FourSquare))
+    * Yammer - ([Show Screenshot](https://github.com/3pillarlabs/socialauth-android/wiki/Guide-Yammer))
+    * RunKeeper - ([Show Screenshot](https://github.com/3pillarlabs/socialauth-android/wiki/Guide-RunKeeper))
+    * Google Plus
  * Replace the keys and secrets in oauth_consumer.properties file with your keys and secrets.
 
 ###Step 2 : Know SDK
