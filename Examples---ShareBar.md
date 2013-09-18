@@ -1,14 +1,18 @@
 This option lets you integrate a bar of providers in your app as shown below :
 
-Load main.xml and create bar using LinearLayout. You can modify the bar using main.xml for your app.
+![ShareBar](images/sharebar.png)
+
+  * Load main.xml and create bar using LinearLayout. You can modify the bar using main.xml for your app.
+   ```
     setContentView(R.layout.main);
     LinearLayout bar = (LinearLayout)findViewById(R.id.linearbar);
     bar.setBackgroundResource(R.drawable.bar_gradient);
-Create SocialAuthAdapter object.
-Add providers to object.
-Pass bar object as argument to enable() method. This method will create the bar and enable providers.
-Receive the response in ResponseListener, A Dialoglistener to listen responses.
-Call update() to share the status.
+   ```
+  * Create SocialAuthAdapter object.
+  * Add providers to object.
+  * Pass bar object as argument to enable() method. This method will create the bar and enable providers.
+  * Receive the response in ResponseListener, A Dialoglistener to listen responses.
+  * Call update() to share the status.
 
 Here is the code snippet :
 ```
