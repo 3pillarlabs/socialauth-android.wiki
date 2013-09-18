@@ -1,4 +1,4 @@
-###Step by Step Guide to Get Facebook consumer key and secrets.
+###Step by Step Guide to Get Twitter consumer key and secrets.
 
 1.  Go to URL - http://twitter.com/apps and fill username and password. Create account if you don't have one.
 
