@@ -1,8 +1,9 @@
-This option lets you implement providers in your way. You can show them either in ListView , GridView , Context Menu , Dialog or any way you want. Here is example of how to use library with own List View:
+This option lets you implement providers in your way. You can show them either in ListView , GridView , Context Menu , Dialog or any way you want.
+
+**ListView Example**
 
 ![CustomUI](images/socialauthcontacts.png)
 
-**ListView Example**
 Here is example how to use custom-ui with listview :
 ```
     // Adapter initialization
