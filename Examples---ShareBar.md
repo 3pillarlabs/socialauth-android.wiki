@@ -48,7 +48,7 @@ Here is the code snippet :
 ```
 
 ### Share Message
-Supports : Facebook, Twitter, Linkedin, !MySpace, Yahoo, Yammer) 
+Supports : Facebook, Twitter, Linkedin, MySpace, Yahoo, Yammer 
 ```
 private final class ResponseListener implements DialogListener 
 {
@@ -90,7 +90,6 @@ private final class MessageListener implements SocialAuthListener<Integer> {
 ###Share Message by EMAIL & MMS 
 This functionality is currently supported by only share-bar and share-button
 ```
-{{{
 private final class ResponseListener implements DialogListener 
 {
    public void onComplete(Bundle values) {
