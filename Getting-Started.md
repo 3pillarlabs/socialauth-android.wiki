@@ -33,7 +33,7 @@ Add images of providers to drawables. You can also take images from apps in exam
   * Move to your project properties -> Java Build Path -> Order and Export. Move the socialauth libs on top and export. Check examples in case you find issues else you may get noClassDefFound Error.
 
 ###Step 4 : Adding Permissions in Manifest File
- ```
+```
  <uses-permission android:name="android.permission.INTERNET"></uses-permission>
  <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"></uses-permission>
 ```
