@@ -1,7 +1,9 @@
 SocialAuth Android supports lot of other methods which can help you in development.
 
 **Update Message with Link Preview**
+
 This method is supported only by Facebook
+
 ```
 adapter.updateStory(
 		"Hello SocialAuth Android" + System.currentTimeMillis(),
@@ -15,6 +17,7 @@ adapter.updateStory(
 ```
 
 **Sign Out**
+
 The sign out functionality now sign out the provider.Fixed the bug in V 1.0
 
 ```
