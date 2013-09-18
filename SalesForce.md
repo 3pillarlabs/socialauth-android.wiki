@@ -8,4 +8,4 @@
 
    ![SalesForce](images/salesforce2.png)
 
-1. Enter Details. Please note Salesforce requires https url in callback url.rties.
+1. Enter Details. Please note Salesforce requires https url in callback url
