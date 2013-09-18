@@ -6,6 +6,6 @@
 
 1. Click New.
 
-   ![SalesForce](images/salesforce2.png)
+   ![SalesForce](images/salesforce2.jpg)
 
 1. Enter Details. Please note Salesforce requires https url in callback url
