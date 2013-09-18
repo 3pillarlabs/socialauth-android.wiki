@@ -6,7 +6,7 @@
 
 1. You will see Yahoo Developer Network page. Press My Projects button on right most side to open My Projects page. Click New Project Button. You will see the dialog below. Choose standard.
 
-   ![Yahoo](images/yahoo2.jpg)
+   ![Yahoo](images/yahoo1.png)
 
 
 1. Fill your application name, app description, callback url and app domain. Write any dummmy url as callback url and app domain. Next in Access Scopes -> Choose app requires access to private user data. On choosing you will get list of Yahoo Services. Here are the settings -> 
