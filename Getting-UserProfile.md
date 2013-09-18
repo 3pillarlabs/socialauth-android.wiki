@@ -31,3 +31,15 @@ public void onExecute(Profile t) {
    Log.d("Custom-UI",  "Profile Image URL  = " + profileMap.getProfileImageURL());
 }
 ```
+
+Please note different providers support different fields. Here is the list :
+ * Facebook : FullName , FirstName , LastName , Email , Location , Gender , Language , Country
+ * Twitter  : Display Name , FullName, Language
+ * MySpace  : Display Name , FirstName , LastName, Location, Language
+ * Linkedin : Display Name , FirstName , LastName , Email, Location
+ * FourSquare : Display Name , FirstName , LastName, Email, Location , Gender
+ * SalesForce : Display Name , FirstName , LastName, Email, Language, Country
+ * Yahoo : Display Name , FirstName , LastName, Email, Location, Gender, Language
+ * Google : Display Name , FirstName , LastName, Email, Language, Country
+ * Yammer : FullName, Email, Location
+ * RunKeeper : FullName , FirstName, Location, Gender
