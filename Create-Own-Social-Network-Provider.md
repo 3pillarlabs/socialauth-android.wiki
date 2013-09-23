@@ -3,7 +3,7 @@ This articles describes how you can create your own social network provider. In 
 **Using OAuthConsumer.properties**
 
 You first need to do following steps :
-* See the provider you are looking to create support OAuth2 or OAuth1.
+* See the provider that you are looking to create supports OAuth2 or OAuth1.
 * Note down Authorization URL, Request URL(for oAUTH1 only), Access Token URL , Any custom permissions require to access data(optional,some social client define it as scope also ex : full_profile for linkedin). You can get it from the documentation on developer website of provider.
 * Create consumer key and consumer secret. You can do this by creating an account on provider website and create your app. After creating the app you can obtain key , secret and callback url.
 * Now , if you need to specify the provider. The syntax is
