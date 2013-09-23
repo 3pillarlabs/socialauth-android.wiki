@@ -1,4 +1,4 @@
-This articles describes how you can create your own social network provider. In SocialAuth Android 3.0 we have introduced GenericProvider that can help you to achieve this task.
+This articles describes how you can create your own social network provider. In SocialAuth Android 3.0 we have introduced GenericProvider that can help you to achieve this task.This document assumes user is familiar with OAuth mechanism and creation of apps on social networks like facebook.
 
 **Using OAuthConsumer.properties**
 
@@ -42,4 +42,3 @@ Now your provider is added and it should do the authentication for you. After ge
 
 
 You may face number of issues before authentication which you may need to handle by modifying source code of socialauth android. Please mail us or post on issue thread for help.
-
