@@ -1,4 +1,4 @@
-This articles describes how you can create your own social network provider. In SocialAuth Android 3.0 we have introduced GenericProvider that can help you to achieve this task.This document assumes user is familiar with OAuth mechanism and creation of apps on social networks like facebook.
+This articles describes how you can create your own social network provider. In SocialAuth Android 3.0 we have introduced GenericProvider that can help you to achieve this task.This document assumes user is familiar with OAuth mechanism and creation of apps on social networks like facebook. Here we are looking to create Linkedin oAuth2 provider
 
 **Using OAuthConsumer.properties**
 
@@ -17,7 +17,7 @@ socialauth.linkedin2  = org.brickred.socialauth.provider.GenericOAuth1Provider
 ```
 socialauth already contains  linkedin 1.0 provider , so try to use different name for your provider in case provider with same name already exist. GenericOAuth2Provider class handles all the oAuth mechanism for you. Available in socialauth java lib.
 
-So this is how your oAuthconsumers.properties should look
+So this is how your oAuthconsumers.properties should look:
 ```
 socialauth.linkedin2 = org.brickred.socialauth.provider.GenericOAuth2Provider
 linkedin2.consumer_key = bh82t52rdos6
