@@ -1,15 +1,20 @@
 ###Step by Step Guide to Get Facebook consumer key and secrets.
 
-1. Go to URL - http://www.facebook.com/developers and fill username and password. Create account if you don't have one.
+1. Open - [https://developers.facebook.com/apps] and enter user name and password. Create account if you don't have facebook account.
 
    ![Facebook](images/facebook3.png)
 
-1. After creation of account , this page will open - https://developers.facebook.com/apps
+1. Press Create new app. You will view the screen below.Fill App name and category (Social , Utility etc.) and press Create App.
 
    ![Facebook](images/facebookscreen1.png)
 
-1. Create new App and Fill all details as shown below. Fill dummy url in site url field.
+1. You will get App Dashboard. Press settings in left menu and you will the screen below with AppID and secret.Click Add Platform and choose Android.
    ![Facebook](images/facebookscreen2.png)
 
-1. Note down keys and secrets and copy them in oauth_consumers.properties file.
+1. You will see the screen below. Just enter the Key Hash by generating with below code.(Check Generating Facebook Key Hash in wiki)
 
+1. Go to Status and Review. And click the below tab to make it live.
+
+1. Note App ID and secret.
+
+1. Add AppID and secret in oauth_consumer.properties file.
