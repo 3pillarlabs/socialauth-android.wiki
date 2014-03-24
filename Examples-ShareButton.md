@@ -113,4 +113,4 @@ if (providerName.equalsIgnoreCase("share_mms")) {
 
 You can also use share-button to load profile,contacts, albums ,feeds and uploading images. But we recommend it use for sharing.
 
-To see the functionality, view share-button example from socialauth-android-sdk-2.6 zip on Download Page.
+To see the functionality, view share-button example from socialauth-android-sdk-3.2 zip on Download Page.
