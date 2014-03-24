@@ -1,4 +1,4 @@
-###Step by Step Guide to Get Twitter consumer key and secrets.
+###Step by Step Guide to Get Google consumer key and secrets.
 
 1.  Go to URL - http://code.google.com/apis/accounts/docs/RegistrationForWebAppsAuto.html and fill username and password if not already login. Create account if you don't have one.
 
