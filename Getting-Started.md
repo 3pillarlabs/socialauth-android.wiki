@@ -55,7 +55,6 @@ You can use library in following three ways :
 
 ###Demo Apps
 * CustomUI : The app demonstrates how you can access different functionalists of specific provider.
-* LifeView : This app get albums from facebook and twitter and display in GridView. You can download app directly from This app is supported on GoogleTV too.
 
 ###Please Note
 SocialAuth Android 3.2 supports Facebook , Twitter , MySpace , Linkedin , Google, FourSquare ,SalesForce , Yahoo, Yammer, Runkeeper, Google Plus(Google OAuth2.0), Flickr , Instagram
