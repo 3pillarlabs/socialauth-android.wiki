@@ -12,7 +12,7 @@
 
    ![Facebook](images/facebook3.png)
 
-1. You will see the screen below. Just enter the Key Hash by generating with below code.(Check Generating Facebook Key Hash in wiki)
+1. You will see the screen below. Just enter the Key Hash by generating with below code.(Check [Generating Facebook Key Hash](https://developers.facebook.com/docs/android/getting-started#release-key-hash))
 
    ![Facebook](images/facebookscreen1.png)
 
